@@ -17,7 +17,7 @@ public class User {
     @Column(nullable = false)
     private Long id;
 
-    @Column(unique = true,nullable = false)
+    @Column(unique = true, nullable = false)
     private String email;
 
     @Column(nullable = false)
@@ -28,8 +28,7 @@ public class User {
 
     @ElementCollection(fetch = FetchType.EAGER)
     @Enumerated(EnumType.STRING)
-    private Set<Role>roles;
-
+    private Set<Role> roles;
 
 
 }
