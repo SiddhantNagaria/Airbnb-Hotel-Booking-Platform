@@ -1,6 +1,7 @@
 package com.project.airbnb_App.service;
 
 import com.project.airbnb_App.dto.HotelDto;
+import com.project.airbnb_App.dto.HotelInfoDto;
 
 public interface HotelService {
 
@@ -13,4 +14,7 @@ public interface HotelService {
     void deleteHotelById(Long hotelId);
 
     void activateHotel(Long hotelId);
+
+    HotelInfoDto getHotelInfoById(Long hotelId);
+
 }
